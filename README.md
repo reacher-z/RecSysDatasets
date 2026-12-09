@@ -129,6 +129,9 @@ Each user is able to add anime to their completed list and give it a rating and 
 * [Pinterest](https://github.com/hexiangnan/neural_collaborative_filtering/tree/master/Data):
 This dataset is originally constructed by paper Learning image and user features for recommendations in social networks for evaluating content-based image recommendation, and processed by paper Neural Collaborative Filtering.
 
+* [CelebHair](https://link.springer.com/chapter/10.1007/978-3-030-82153-1_27):
+This dataset is constructed based on CelebA in the KSEM 2021 paper CelebHair: A New Large-Scale Dataset for Hairstyle Recommendation Based on CelebA ([Guide](https://yuxuan.world/research/papers/celebhair/)) for visual hairstyle recommendation with face-shape and hairstyle annotations.
+
 ### Jokes
 * [Jester](http://eigentaste.berkeley.edu/dataset/):
 This dataset contains anonymous ratings of jokes by users of the Jester Joke Recommender System.
